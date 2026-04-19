@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SharedPreferences Demo"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A2E"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
+
+        <!-- INPUT SECTION -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="── Input Data ──"
+            android:textStyle="bold" android:textColor="#3A86FF"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText android:id="@+id/etUsername"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Enter username (String)"
+            android:background="#FFFFFF"
+            android:padding="12dp" android:layout_marginBottom="8dp"/>
+
+        <EditText android:id="@+id/etAge"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Enter age (Integer)"
+            android:inputType="number"
+            android:background="#FFFFFF"
+            android:padding="12dp" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Is Logged In (Boolean): " android:textSize="15sp"/>
+            <Switch android:id="@+id/switchLoggedIn"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- TASK BUTTONS -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="── Tasks ──"
+            android:textStyle="bold" android:textColor="#3A86FF"
+            android:layout_marginBottom="8dp"/>
+
+        <Button android:id="@+id/btnStore"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Task 1 — Store Username"
+            android:backgroundTint="#3A86FF" android:layout_marginBottom="6dp"/>
+
+        <Button android:id="@+id/btnRetrieve"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Task 2 — Retrieve &amp; Display"
+            android:backgroundTint="#06D6A0" android:layout_marginBottom="6dp"/>
+
+        <Button android:id="@+id/btnUpdate"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Task 3 — Update Username"
+            android:backgroundTint="#FFB703" android:layout_marginBottom="6dp"/>
+
+        <Button android:id="@+id/btnDelete"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Task 4 — Delete Username Key"
+            android:backgroundTint="#EF476F" android:layout_marginBottom="6dp"/>
+
+        <Button android:id="@+id/btnClearAll"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Task 5 — Clear All Data"
+            android:backgroundTint="#8338EC" android:layout_marginBottom="6dp"/>
+
+        <Button android:id="@+id/btnMultiType"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Task 6 — Store Multiple Types"
+            android:backgroundTint="#3A86FF" android:layout_marginBottom="6dp"/>
+
+        <Button android:id="@+id/btnCheckExists"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Task 7 — Check If Key Exists"
+            android:backgroundTint="#06D6A0" android:layout_marginBottom="6dp"/>
+
+        <Button android:id="@+id/btnDefaultVal"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Task 8 — Retrieve With Default"
+            android:backgroundTint="#FB5607" android:layout_marginBottom="16dp"/>
+
+        <!-- OUTPUT SECTION -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="── Output Log ──"
+            android:textStyle="bold" android:textColor="#3A86FF"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Output will appear here..."
+            android:textSize="14sp"
+            android:textColor="#1A1A2E"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:lineSpacingExtra="4dp"
+            android:minHeight="200dp"/>
+
+    </LinearLayout>
+</ScrollView>
